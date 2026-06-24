@@ -4,7 +4,7 @@
 // listeners below are never in the TDZ during the import cycle.
 import { DATA, WORLDIDS } from './data.js';
 import { $, globe } from './util.js';
-import { fitScope, fitCountry, frameWorld, zoomAt, clearMarks, mark } from './map.js';
+import { fitScope, fitCountry, frameWorld, zoomAt, clearMarks, mark, setFog, isFog } from './map.js';
 import { openDossier, closeDossier } from './dossier.js';
 import { Quiz, updateMastery } from './quiz.js';
 
@@ -26,6 +26,10 @@ globe.addEventListener('mousedown',killHint,{once:true}); globe.addEventListener
 /* ---------- zoom buttons ---------- */
 const cw=()=>{const r=globe.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2];};
 $('#zin').onclick=()=>zoomAt(...cw(),0.7); $('#zout').onclick=()=>zoomAt(...cw(),1.43); $('#zreset').onclick=frameWorld;
+
+/* ---------- fog-of-war toggle ---------- */
+const fogBtn=$('#zfog');
+fogBtn.onclick=()=>{ const on=!isFog(); setFog(on); fogBtn.classList.toggle('on',on); };
 
 /* ---------- mode switch ---------- */
 export function setMode(m){

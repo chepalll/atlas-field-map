@@ -9,6 +9,14 @@
 .cty{fill:var(--land);stroke:var(--land-stroke);stroke-width:.6;vector-effect:non-scaling-stroke;
   transition:fill .18s ease}
 @media (hover:hover){.cty:hover{fill:var(--land-hi)}}
+/* fog-of-war mastery shading (toggled from #zoom); the state classes below sit later in the
+   cascade at equal specificity, so selection / quiz feedback always override the fog fill */
+.cty.m0{fill:var(--fog0)}
+.cty.m1{fill:var(--fog1)}
+.cty.m2{fill:var(--fog2)}
+.cty.m3{fill:var(--fog3)}
+.cty.m4{fill:var(--fog4)}
+.cty.m5{fill:var(--fog5)}
 .cty.sel{fill:var(--amber)}
 .cty.qtarget{fill:var(--amber);animation:qpulse 1.4s ease-in-out infinite}
 .cty.right{fill:var(--teal)}

@@ -180,3 +180,18 @@ function tapCountry(id){
   if(Quiz.active){ if(Quiz.type==='locate'&&!Quiz.answered) Quiz.answerLocate(id); return; }
   clearMarks(); mark(id,'sel'); openDossier(id);
 }
+
+/* ---------- fog-of-war: shade the map by spaced-repetition mastery (brief §9, P0) ---------- */
+let fogOn=false;
+function fogClassFor(id){ const m=Quiz.mastery[id]; const box=m?m.box:0; return 'm'+Math.max(0,Math.min(5,box)); }
+export function isFog(){ return fogOn; }
+export function setFog(on){ fogOn=!!on; applyFog(); }
+// Iterate the DOM, not the paths dict, so countries split into multiple same-id <path>
+// features all get shaded (the dict keeps only the last path per id).
+export function applyFog(){
+  for(const p of globe.querySelectorAll('.cty')){ p.classList.remove('m0','m1','m2','m3','m4','m5'); if(fogOn) p.classList.add(fogClassFor(p.dataset.id)); }
+}
+export function updateFogCountry(id){
+  if(!fogOn) return;
+  for(const p of globe.querySelectorAll('.cty[data-id="'+id+'"]')){ p.classList.remove('m0','m1','m2','m3','m4','m5'); p.classList.add(fogClassFor(id)); }
+}

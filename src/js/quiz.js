@@ -4,7 +4,7 @@
 // used only inside Quiz methods (call-time), so the cycle with map.js resolves.
 import { DATA, FLAGS, WORLDIDS } from './data.js';
 import { $, shuffle, flagImg, fmtNum } from './util.js';
-import { fitScope, fitCountry, clearMarks, mark } from './map.js';
+import { fitScope, fitCountry, clearMarks, mark, updateFogCountry } from './map.js';
 import { openDossier, closeDossier } from './dossier.js';
 import { saveProgress } from './persist.js';
 
@@ -130,7 +130,8 @@ export const Quiz={
     else { m.box=Math.max(m.box-1,0); m.due=this.tick+1; this.streak=0; }
     this.renderFeedback(ok, wrongId, revealed);
     updateMastery();
-    saveProgress();   // persist SRS state after every graded answer (brief §7)
+    saveProgress();        // persist SRS state after every graded answer (brief §7)
+    updateFogCountry(id);  // live-light this country on the fog map when fog is on
   },
   revealLocate(){
     if(this.answered)return; this.answered=true;

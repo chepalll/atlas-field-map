@@ -3,6 +3,7 @@
 // blobs, and (3) the esbuild-bundled JS IIFE into src/index.html's placeholders, then
 // asserts the output makes zero external requests (brief §6.7 / §13.2).
 import { readFileSync, writeFileSync, mkdirSync, cpSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
@@ -70,7 +71,9 @@ writeFileSync(r('dist/atlas.html'), html);
 // standalone — its SW registration no-ops on file://.
 writeFileSync(r('dist/index.html'), html);
 cpSync(r('src/manifest.webmanifest'), r('dist/manifest.webmanifest'));
-cpSync(r('src/sw.js'), r('dist/sw.js'));
+// Stamp the service worker's cache name with a content hash so updates propagate to clients.
+const ver = createHash('sha1').update(html).digest('hex').slice(0, 8);
+writeFileSync(r('dist/sw.js'), readFileSync(r('src/sw.js'), 'utf8').replace('__ATLAS_CACHE__', `atlas-${ver}`));
 cpSync(r('src/icons'), r('dist/icons'), { recursive: true });
 
 const kb = (Buffer.byteLength(html) / 1024).toFixed(0);

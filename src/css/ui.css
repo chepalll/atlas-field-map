@@ -41,6 +41,7 @@ select.scope{appearance:none;background:rgba(255,255,255,.05);border:1px solid v
   cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:var(--body)}
 #zoom button:hover{color:var(--text);border-color:var(--amber)}
 #zoom .small{font-size:11px;letter-spacing:.05em;font-family:var(--mono)}
+#zoom button.on{color:var(--amber-ink);background:var(--amber);border-color:var(--amber)}
 
 /* ---------- hint ---------- */
 #hint{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:20;

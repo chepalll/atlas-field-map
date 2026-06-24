@@ -4,6 +4,8 @@
   --land:#cfc8b4; --land-hi:#ece6d2; --land-stroke:#28384e;
   --amber:#e7a13a; --amber-ink:#2a1c06; --amber-soft:rgba(231,161,58,.16);
   --teal:#36c0a4; --red:#e5664e;
+  /* fog-of-war mastery ramp: m0 dim/unseen -> m5 fully mastered (brief §9 P0) */
+  --fog0:#283440; --fog1:#2f4a4a; --fog2:#366059; --fog3:#3c8770; --fog4:#38a88e; --fog5:#36c0a4;
   --text:#e9edf4; --text2:#94a3b7; --text3:#5e7089;
   --disp:'Space Grotesk',system-ui,sans-serif;
   --body:'Inter',system-ui,sans-serif;

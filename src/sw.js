@@ -1,7 +1,8 @@
 // sw.js — offline app-shell cache for the hosted-PWA distribution (brief §7, Phase 4).
 // The single-file build (Scriptable / file://) never registers a SW, so this is inert there.
-// Bump CACHE on each shipped change so clients pick up the new shell (activate prunes old).
-const CACHE = 'atlas-v1';
+// CACHE is stamped with a content hash of the built HTML at build time, so every shipped
+// change yields a new cache name -> the updated SW re-caches and `activate` prunes the old.
+const CACHE = '__ATLAS_CACHE__';
 const SHELL = [
   './', './index.html', './atlas.html', './manifest.webmanifest', './icons/icon.svg'
 ];
