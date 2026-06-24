@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b1422">
+<title>Atlas — Geopolitics Field Map</title>
+<!-- Fonts: the reference prototype loaded Space Grotesk / Inter / IBM Plex Mono from Google
+     Fonts via external <link>. That violates the hard "zero external requests" constraint
+     (brief §6.7), so the links are intentionally dropped here; every font-family in the CSS
+     already declares a system fallback (system-ui / ui-monospace). To restore the exact
+     typefaces offline, embed subset WOFF2 as base64 @font-face in a later pass. -->
+<!-- INLINE:CSS -->
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <svg id="globe" preserveAspectRatio="xMidYMid meet" aria-label="Interactive world map"></svg>
+  </div>
+
+  <div id="bar">
+    <div class="brand"><span class="dot"></span><span>Atlas</span><b>// Field Map</b></div>
+    <div class="spacer"></div>
+    <div class="qscope" id="qscope">
+      <select class="scope" id="scopeSel">
+        <option value="all">Whole world</option>
+        <option value="Africa">Africa</option>
+        <option value="Americas">Americas</option>
+        <option value="Asia">Asia</option>
+        <option value="Europe">Europe</option>
+        <option value="Oceania">Oceania</option>
+      </select>
+      <div class="mstat"><span>Learned <span class="v" id="mLearned">0</span>/<span id="mTotal">0</span></span><span>Streak <span class="v streak" id="mStreak">0</span></span></div>
+    </div>
+    <input id="search" placeholder="Jump to a country…" autocomplete="off" spellcheck="false">
+    <div class="seg" id="modeSeg">
+      <button data-mode="explore" class="on">Explore</button>
+      <button data-mode="quiz">Quiz</button>
+    </div>
+  </div>
+
+  <div id="tip"></div>
+  <div id="hint">Tap any country to open its dossier</div>
+
+  <div id="zoom">
+    <button id="zin" aria-label="Zoom in">+</button>
+    <button id="zout" aria-label="Zoom out">−</button>
+    <button id="zreset" class="small" aria-label="Reset view">fit</button>
+  </div>
+
+  <aside id="dossier" aria-label="Country dossier">
+    <div class="grab"></div>
+    <button class="dclose" id="dclose" aria-label="Close">✕</button>
+    <div id="dbody"></div>
+  </aside>
+
+  <div id="quiz">
+    <div class="qtopline"><span class="qkind" id="qkind">Identify</span><button class="qskip" id="qskip">skip ›</button></div>
+    <p class="qprompt" id="qprompt"></p>
+    <div id="qchoices"></div>
+    <div id="qfeed"></div>
+  </div>
+</div>
+<!-- INLINE:DATA -->
+<!-- INLINE:JS -->
+</body>
+</html>

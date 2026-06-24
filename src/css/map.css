@@ -1,0 +1,16 @@
+/* ---------- map ---------- */
+#stage{position:absolute;inset:0;background:
+  radial-gradient(120% 90% at 50% 18%, #112138 0%, var(--sea) 62%, #070e18 100%);}
+#globe{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#globe.drag{cursor:grabbing}
+.grat line{stroke:rgba(126,156,196,.06);stroke-width:.4;vector-effect:non-scaling-stroke}
+.sealine polyline{fill:none;stroke:#46627f;stroke-width:1;stroke-dasharray:3 3;vector-effect:non-scaling-stroke;opacity:.55}
+.lakes path{fill:#15273f;stroke:#2b3c55;stroke-width:.4;vector-effect:non-scaling-stroke}
+.cty{fill:var(--land);stroke:var(--land-stroke);stroke-width:.6;vector-effect:non-scaling-stroke;
+  transition:fill .18s ease}
+@media (hover:hover){.cty:hover{fill:var(--land-hi)}}
+.cty.sel{fill:var(--amber)}
+.cty.qtarget{fill:var(--amber);animation:qpulse 1.4s ease-in-out infinite}
+.cty.right{fill:var(--teal)}
+.cty.wrong{fill:var(--red)}
+@keyframes qpulse{0%,100%{filter:drop-shadow(0 0 .4px var(--amber))}50%{filter:drop-shadow(0 0 3px var(--amber))}}

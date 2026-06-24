@@ -1,0 +1,48 @@
+/* ---------- quiz bar ---------- */
+#quiz{position:fixed;z-index:35;left:50%;bottom:18px;transform:translateX(-50%);width:min(640px,calc(100vw - 32px));
+  background:rgba(13,24,40,.92);backdrop-filter:blur(12px);border:1px solid var(--edge2);
+  border-radius:16px;padding:16px 18px;display:none}
+#quiz.show{display:block}
+.qtopline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.qkind{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+.qskip{appearance:none;background:transparent;border:0;color:var(--text3);font-family:var(--mono);font-size:11px;
+  cursor:pointer;letter-spacing:.05em}
+.qskip:hover{color:var(--text2)}
+.qprompt{font-family:var(--disp);font-weight:500;font-size:19px;margin:0 0 14px;line-height:1.3}
+.qprompt .fg{font-size:22px;margin-right:6px}
+#qchoices{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#qchoices.flags{grid-template-columns:1fr 1fr 1fr 1fr}
+.opt{appearance:none;text-align:left;background:rgba(255,255,255,.04);border:1px solid var(--edge2);
+  color:var(--text);border-radius:10px;padding:12px 14px;font-family:var(--body);font-size:14px;cursor:pointer;
+  transition:background .12s,border-color .12s}
+.opt:hover{background:rgba(255,255,255,.08);border-color:var(--text3)}
+.opt.flag{text-align:center;padding:9px}
+.opt.flag img{width:54px;height:auto;border-radius:3px;border:1px solid var(--edge);display:block;margin:0 auto}
+.opt.correct{border-color:var(--teal);background:rgba(54,192,164,.16);color:#bff3e6}
+.opt.incorrect{border-color:var(--red);background:rgba(229,102,78,.16);color:#f6c5ba}
+.opt:disabled{cursor:default}
+.qhint{font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text2);text-align:center;
+  padding:13px;border:1px dashed var(--edge2);border-radius:10px}
+.qhint b{color:var(--amber)}
+.qhint.locate{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.qhint .reveal{appearance:none;border:1px solid var(--amber);background:var(--amber-soft);color:var(--amber);
+  border-radius:7px;padding:6px 13px;font-family:var(--body);font-size:12.5px;font-weight:600;cursor:pointer;
+  letter-spacing:.01em;white-space:nowrap}
+.qhint .reveal:hover{background:rgba(231,161,58,.24)}
+#qfeed{display:none;margin-top:13px;padding-top:13px;border-top:1px solid var(--edge)}
+#qfeed.show{display:block}
+.fline{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:500;margin-bottom:9px}
+.fline .ic{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:13px;flex:none;color:#08121e}
+.fline.ok .ic{background:var(--teal)}
+.fline.no .ic{background:var(--red)}
+.fline.reveal .ic{background:var(--amber);color:#08121e}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--text2);margin-bottom:13px}
+.facts span{white-space:nowrap}
+.facts b{color:var(--text);font-weight:500}
+.facts .m{font-family:var(--mono)}
+.fbtns{display:flex;gap:9px}
+.fbtns button{flex:1;appearance:none;border-radius:9px;padding:10px;font-family:var(--body);font-weight:600;
+  font-size:13px;cursor:pointer;border:1px solid var(--edge2);background:rgba(255,255,255,.05);color:var(--text)}
+.fbtns .next{border-color:var(--amber);background:var(--amber);color:var(--amber-ink)}
+.fbtns button:hover{filter:brightness(1.08)}

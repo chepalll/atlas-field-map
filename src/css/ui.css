@@ -1,0 +1,89 @@
+/* ---------- top bar ---------- */
+#bar{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:14px;
+  padding:11px 16px;background:rgba(11,20,34,.72);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--edge)}
+.brand{display:flex;align-items:center;gap:9px;font-family:var(--mono);font-size:12px;
+  letter-spacing:.16em;color:var(--text2);text-transform:uppercase;white-space:nowrap}
+.brand b{color:var(--text);font-weight:600}
+.brand .dot{width:8px;height:8px;border-radius:50%;background:var(--amber);
+  box-shadow:0 0 8px var(--amber)}
+.spacer{flex:1}
+.seg{display:flex;border:1px solid var(--edge2);border-radius:9px;overflow:hidden;font-size:13px}
+.seg button{appearance:none;background:transparent;border:0;color:var(--text2);
+  padding:7px 15px;font-family:var(--body);font-weight:500;cursor:pointer;letter-spacing:.01em}
+.seg button.on{background:var(--amber);color:var(--amber-ink);font-weight:600}
+#search{appearance:none;background:rgba(255,255,255,.05);border:1px solid var(--edge);
+  color:var(--text);border-radius:9px;padding:8px 12px;font-family:var(--body);font-size:13px;width:190px}
+#search::placeholder{color:var(--text3)}
+#search:focus{outline:none;border-color:var(--edge2);background:rgba(255,255,255,.08)}
+.qscope{display:none;align-items:center;gap:10px}
+.qscope.show{display:flex}
+select.scope{appearance:none;background:rgba(255,255,255,.05);border:1px solid var(--edge);
+  color:var(--text);border-radius:9px;padding:8px 30px 8px 12px;font-family:var(--body);font-size:13px;
+  cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%2394a3b7' stroke-width='2'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 10px center}
+.mstat{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;color:var(--text2)}
+.mstat .v{color:var(--text);font-weight:600}
+.mstat .streak{color:var(--amber)}
+
+/* ---------- tooltip ---------- */
+#tip{position:fixed;z-index:25;pointer-events:none;background:rgba(8,15,26,.92);
+  border:1px solid var(--edge2);border-radius:7px;padding:5px 9px;font-family:var(--mono);
+  font-size:11px;letter-spacing:.03em;color:var(--text);display:none;white-space:nowrap}
+#tip .fg{margin-right:6px}
+#tip small{color:var(--text3);margin-left:6px}
+#tip .tw{font-style:italic;color:#9fc0dd;letter-spacing:.05em}
+
+/* ---------- zoom controls ---------- */
+#zoom{position:fixed;left:16px;bottom:16px;z-index:24;display:flex;flex-direction:column;gap:7px}
+#zoom button{width:38px;height:38px;border-radius:9px;border:1px solid var(--edge2);
+  background:rgba(16,29,48,.82);backdrop-filter:blur(6px);color:var(--text2);font-size:17px;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:var(--body)}
+#zoom button:hover{color:var(--text);border-color:var(--amber)}
+#zoom .small{font-size:11px;letter-spacing:.05em;font-family:var(--mono)}
+
+/* ---------- hint ---------- */
+#hint{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:20;
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--text2);
+  background:rgba(8,15,26,.7);border:1px solid var(--edge);border-radius:20px;padding:7px 16px;
+  transition:opacity .5s ease}
+
+/* ---------- dossier ---------- */
+#dossier{position:fixed;z-index:40;top:54px;right:0;bottom:0;width:392px;background:var(--panel);
+  border-left:1px solid var(--edge2);transform:translateX(102%);transition:transform .34s cubic-bezier(.2,.7,.2,1);
+  overflow-y:auto;overscroll-behavior:contain}
+#dossier.open{transform:translateX(0)}
+.grab{display:none}
+.dclose{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:8px;border:1px solid var(--edge);
+  background:rgba(255,255,255,.04);color:var(--text2);font-size:15px;cursor:pointer;line-height:1}
+.dclose:hover{color:var(--text);border-color:var(--edge2)}
+.dhead{padding:22px 22px 16px;border-bottom:1px solid var(--edge)}
+.deyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);
+  margin:0 0 10px}
+.dflag{margin-bottom:10px}
+.flag-lg{width:62px;height:auto;border-radius:4px;border:1px solid var(--edge2);display:block;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.flag-xs{width:20px;height:auto;border-radius:2px;vertical-align:-4px;margin-right:7px;border:1px solid var(--edge)}
+.dname{font-family:var(--disp);font-weight:600;font-size:27px;margin:0;letter-spacing:-.01em;color:#fff}
+.doff{font-size:12.5px;color:var(--text2);margin:5px 0 0;line-height:1.45}
+.dcoord{font-family:var(--mono);font-size:11px;color:var(--text3);margin-top:9px;letter-spacing:.05em}
+.sect{padding:16px 22px;border-bottom:1px solid var(--edge)}
+.sect:last-child{border-bottom:0}
+.slabel{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--text3);
+  margin:0 0 12px;display:flex;align-items:center;gap:8px}
+.slabel::after{content:"";flex:1;height:1px;background:var(--edge)}
+.row{display:flex;gap:12px;align-items:baseline;margin:0 0 9px}
+.row:last-child{margin-bottom:0}
+.rk{font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--text3);
+  text-transform:uppercase;width:96px;flex:none;padding-top:1px}
+.rv{font-size:13.5px;color:var(--text);line-height:1.5;flex:1}
+.rv.num{font-family:var(--mono);font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:var(--amber);
+  border:1px solid rgba(231,161,58,.45);background:var(--amber-soft);border-radius:5px;padding:3px 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip-n{font-size:12px;color:var(--text2);background:rgba(255,255,255,.05);border:1px solid var(--edge);
+  border-radius:5px;padding:3px 8px}
+.dfoot{padding:16px 22px 26px}
+.qbtn{width:100%;appearance:none;border:1px solid var(--amber);background:var(--amber-soft);color:var(--amber);
+  border-radius:9px;padding:11px;font-family:var(--body);font-weight:600;font-size:13.5px;cursor:pointer}
+.qbtn:hover{background:rgba(231,161,58,.24)}

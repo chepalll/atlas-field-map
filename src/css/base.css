@@ -1,0 +1,16 @@
+:root{
+  --sea:#0b1422; --sea2:#0d1828; --panel:#101d30; --panel2:#16243c;
+  --edge:rgba(126,156,196,.14); --edge2:rgba(126,156,196,.30);
+  --land:#cfc8b4; --land-hi:#ece6d2; --land-stroke:#28384e;
+  --amber:#e7a13a; --amber-ink:#2a1c06; --amber-soft:rgba(231,161,58,.16);
+  --teal:#36c0a4; --red:#e5664e;
+  --text:#e9edf4; --text2:#94a3b7; --text3:#5e7089;
+  --disp:'Space Grotesk',system-ui,sans-serif;
+  --body:'Inter',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--sea);color:var(--text);font-family:var(--body);
+  overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;}
+#app{position:fixed;inset:0;overflow:hidden}
