@@ -11,7 +11,7 @@ const root = dirname(fileURLToPath(import.meta.url));
 const r = (...p) => join(root, ...p);
 
 // 1. CSS — concatenate in cascade order (MUST match the reference's top-to-bottom order).
-const CSS_ORDER = ['base.css', 'map.css', 'ui.css', 'quiz.css', 'responsive.css'];
+const CSS_ORDER = ['fonts.css', 'base.css', 'map.css', 'ui.css', 'quiz.css', 'responsive.css'];
 const css = CSS_ORDER.map(f => readFileSync(r('src/css', f), 'utf8').trim()).join('\n');
 
 // 2. Data — inline as <script type="application/json"> blobs, keyed exactly as data.js reads.

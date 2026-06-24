@@ -300,6 +300,14 @@ Start here. Do not jump ahead to modes before parity + persistence exist.
 - How deep should history go, given the no-fabrication rule (independence dates only, or a curated "known for" line per country)?
 - File-size ceiling for the offline single-file build (drives whether deep facts ship inline or lazy-load)?
 
+**Resolved (2026-06-24, maintainer):**
+1. **Distribution:** BOTH fully — hosted PWA *and* Scriptable single-file. Requires both storage backends (web IndexedDB/localStorage + Scriptable file-bridge) and a fully self-contained single-file build (no lazy-load reliance; Scriptable cannot fetch).
+2. **UI language:** English only. Still centralize user-facing strings in one module so a FI/EN toggle can be added later without refactoring (§11).
+3. **History depth:** Independence dates only (structured, verifiable). No curated "known for" prose — lowest fabrication risk (§6.1).
+4. **File-size ceiling:** Generous (~2–3 MB acceptable). Embed everything inline — fonts (base64 @font-face) and deep facts — rather than lazy-loading. Keeps the single-file / Scriptable path simple.
+
+**Progress:** Pass A (modular parity refactor + offline build) ✓ · Pass C web persistence ✓ · font embedding ✓ — all committed 2026-06-24. Remaining: PWA (manifest + SW), Scriptable bridge + launcher, Pass B data pipeline (independence dates), modes (fog-of-war P0 first).
+
 ---
 
 *End of brief. Follow §6 (Data Integrity) and §11 (constraints) strictly; sequence work per §12–§13.*
