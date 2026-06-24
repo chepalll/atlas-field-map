@@ -1,0 +1,15 @@
+{
+  "name": "Atlas — Field Map",
+  "short_name": "Atlas",
+  "description": "Offline geography learning — an interactive world map with spaced-repetition quizzes.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1422",
+  "theme_color": "#0b1422",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

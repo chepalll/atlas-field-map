@@ -2,7 +2,7 @@
 // Inlines (1) the CSS concatenated in cascade order, (2) the four build-time data JSON
 // blobs, and (3) the esbuild-bundled JS IIFE into src/index.html's placeholders, then
 // asserts the output makes zero external requests (brief §6.7 / §13.2).
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, cpSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
@@ -64,5 +64,14 @@ if (violations.length) {
 // 6. Write.
 mkdirSync(r('dist'), { recursive: true });
 writeFileSync(r('dist/atlas.html'), html);
+
+// PWA sidecars (brief §7, Phase 4): a hosting entry (index.html, identical to atlas.html),
+// the manifest, the service worker, and the icons. The single-file atlas.html still works
+// standalone — its SW registration no-ops on file://.
+writeFileSync(r('dist/index.html'), html);
+cpSync(r('src/manifest.webmanifest'), r('dist/manifest.webmanifest'));
+cpSync(r('src/sw.js'), r('dist/sw.js'));
+cpSync(r('src/icons'), r('dist/icons'), { recursive: true });
+
 const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
-console.log(`✓ dist/atlas.html — ${kb} KB, zero external requests (CSS ${(Buffer.byteLength(css)/1024).toFixed(0)}KB, JS ${(Buffer.byteLength(js)/1024).toFixed(0)}KB, data inlined)`);
+console.log(`✓ dist/atlas.html (+ index.html, manifest, sw.js, icons/) — ${kb} KB, zero external requests (CSS ${(Buffer.byteLength(css)/1024).toFixed(0)}KB, JS ${(Buffer.byteLength(js)/1024).toFixed(0)}KB, data inlined)`);

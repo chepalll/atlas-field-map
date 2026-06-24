@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Atlas">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="32%" r="92%">
+      <stop offset="0" stop-color="#13243c"/>
+      <stop offset="0.62" stop-color="#0b1422"/>
+      <stop offset="1" stop-color="#070e18"/>
+    </radialGradient>
+  </defs>
+  <!-- full-bleed dark background (maskable-safe; OS applies its own corner mask) -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- globe motif kept within the ~80% maskable safe zone -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="256" cy="256" r="150" stroke="#e7a13a" stroke-width="11"/>
+    <line x1="108" y1="256" x2="404" y2="256" stroke="#e7a13a" stroke-width="9" opacity="0.85"/>
+    <ellipse cx="256" cy="256" rx="62" ry="150" stroke="#e7a13a" stroke-width="9" opacity="0.85"/>
+    <ellipse cx="256" cy="256" rx="150" ry="62" stroke="#36c0a4" stroke-width="8" opacity="0.7"/>
+  </g>
+  <!-- amber brand dot with glow -->
+  <circle cx="256" cy="256" r="21" fill="#e7a13a"/>
+  <circle cx="256" cy="256" r="21" fill="none" stroke="#e7a13a" stroke-width="10" opacity="0.28"/>
+</svg>
