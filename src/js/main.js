@@ -8,3 +8,8 @@ import './map.js';
 import './ui.js';
 import './quiz.js';
 import './dossier.js';
+
+// Restore persisted spaced-repetition progress (brief §7). Async, but localStorage resolves
+// immediately, so mastery is populated before the user can enter quiz mode.
+import { loadProgress } from './persist.js';
+loadProgress();
