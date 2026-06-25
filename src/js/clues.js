@@ -4,6 +4,7 @@
 import { DATA, WORLDIDS } from './data.js';
 import { $, flagImg, fmtNum } from './util.js';
 import { storage } from './storage.js';
+import { Gamify } from './gamify.js';
 
 export const Clues = {
   active: false, score: 0, best: 0, target: null, shown: 0, list: [], solved: false,
@@ -51,6 +52,8 @@ export const Clues = {
   win() {
     this.solved = true; $('#cGuess').disabled = true;
     const pts = Math.max(1, this.list.length - this.shown + 1); // fewer clues shown -> more points
+    Gamify.add(pts * 2);
+    if (this.shown === 1) Gamify.unlock('clues_ace'); // solved before revealing any extra clue
     this.score += pts; if (this.score > this.best) { this.best = this.score; this.save(); }
     this.renderScore();
     this.shown = this.list.length; this.render();

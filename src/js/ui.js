@@ -9,6 +9,7 @@ import { openDossier, closeDossier } from './dossier.js';
 import { Quiz, updateMastery } from './quiz.js';
 import { HiLo } from './hilo.js';
 import { Clues } from './clues.js';
+import { Gamify } from './gamify.js';
 
 /* ---------- search ---------- */
 const search=$('#search');
@@ -40,6 +41,8 @@ Clues.loadBest();
 $('#cGuess').addEventListener('keydown', e => { if (e.key === 'Enter') Clues.guess(); });
 $('#cReveal').onclick = () => Clues.reveal();
 $('#cSkip').onclick = () => Clues.giveUp();
+
+Gamify.load();   // restore XP / level / achievements and render the HUD
 
 /* ---------- mode switch ---------- */
 export function setMode(m){

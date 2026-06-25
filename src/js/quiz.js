@@ -7,6 +7,7 @@ import { $, shuffle, flagImg, fmtNum } from './util.js';
 import { fitScope, fitCountry, clearMarks, mark, updateFogCountry } from './map.js';
 import { openDossier, closeDossier } from './dossier.js';
 import { saveProgress } from './persist.js';
+import { Gamify } from './gamify.js';
 
 export const Quiz={
   active:false, scope:'all', type:null, target:null, last:null, _lt:null, answered:false,
@@ -132,6 +133,7 @@ export const Quiz={
     updateMastery();
     saveProgress();        // persist SRS state after every graded answer (brief §7)
     updateFogCountry(id);  // live-light this country on the fog map when fog is on
+    if(ok) Gamify.add(10); // XP only for genuine success — never for reveals/wrong (§10)
   },
   revealLocate(){
     if(this.answered)return; this.answered=true;

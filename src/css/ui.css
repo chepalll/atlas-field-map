@@ -26,6 +26,20 @@ select.scope{appearance:none;background:rgba(255,255,255,.05);border:1px solid v
 .mstat .v{color:var(--text);font-weight:600}
 .mstat .streak{color:var(--amber)}
 
+/* ---------- level HUD + toasts (gamification §10) ---------- */
+.xphud{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border:1px solid var(--edge);border-radius:9px;padding:6px 10px}
+.xphud #xpLevel{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--amber);white-space:nowrap}
+.xpbar{width:54px;height:5px;border-radius:3px;background:rgba(255,255,255,.1);overflow:hidden}
+.xpbar i{display:block;height:100%;width:0;background:var(--amber);border-radius:3px;transition:width .4s ease}
+#toasts{position:fixed;left:50%;top:64px;transform:translateX(-50%);z-index:60;display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none}
+.toast{font-family:var(--body);font-size:13px;font-weight:500;color:var(--text);background:rgba(13,24,40,.95);
+  border:1px solid var(--edge2);border-radius:10px;padding:9px 16px;box-shadow:0 6px 20px rgba(0,0,0,.4);
+  opacity:0;transform:translateY(-8px);transition:opacity .35s ease,transform .35s ease;white-space:nowrap}
+.toast.show{opacity:1;transform:translateY(0)}
+.toast.lvl{border-color:var(--amber);color:var(--amber)}
+.toast.ach{border-color:var(--teal);color:#bff3e6}
+@media (max-width:760px){ .xphud{display:none} }
+
 /* ---------- tooltip ---------- */
 #tip{position:fixed;z-index:25;pointer-events:none;background:rgba(8,15,26,.92);
   border:1px solid var(--edge2);border-radius:7px;padding:5px 9px;font-family:var(--mono);

@@ -4,6 +4,7 @@
 import { DATA, WORLDIDS } from './data.js';
 import { $, shuffle, flagImg, fmtNum, fmtMoney } from './util.js';
 import { storage } from './storage.js';
+import { Gamify } from './gamify.js';
 
 // area is absent from the dataset (0/252), so the third metric is GDP-per-capita (derived).
 const METRICS = [
@@ -48,7 +49,7 @@ export const HiLo = {
       c.classList.add(cid === higher ? 'correct' : 'incorrect');
       c.disabled = true;
     });
-    if (ok) { this.streak++; if (this.streak > this.best) { this.best = this.streak; this.saveBest(); } }
+    if (ok) { this.streak++; if (this.streak > this.best) { this.best = this.streak; this.saveBest(); } Gamify.add(5); }
     else { this.streak = 0; }
     this.renderScore();
     $('#hFeed').innerHTML = `<div class="fline ${ok ? 'ok' : 'no'}"><span class="ic">${ok ? '✓' : '✕'}</span>${ok ? 'Correct' : 'Not this time'}</div>
