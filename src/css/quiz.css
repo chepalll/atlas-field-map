@@ -46,3 +46,23 @@
   font-size:13px;cursor:pointer;border:1px solid var(--edge2);background:rgba(255,255,255,.05);color:var(--text)}
 .fbtns .next{border-color:var(--amber);background:var(--amber);color:var(--amber-ink)}
 .fbtns button:hover{filter:brightness(1.08)}
+
+/* ---------- shared game panel (Higher/Lower, Clues) ---------- */
+.gpanel{position:fixed;z-index:35;left:50%;bottom:18px;transform:translateX(-50%);width:min(640px,calc(100vw - 32px));
+  background:rgba(13,24,40,.92);backdrop-filter:blur(12px);border:1px solid var(--edge2);border-radius:16px;padding:16px 18px;display:none}
+.gpanel.show{display:block}
+.hscore{font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--text2)}
+.hpair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hcard{appearance:none;background:rgba(255,255,255,.04);border:1px solid var(--edge2);color:var(--text);border-radius:12px;
+  padding:15px 12px;cursor:pointer;text-align:center;transition:background .12s,border-color .12s}
+.hcard:hover{background:rgba(255,255,255,.08);border-color:var(--text3)}
+.hcard img{width:44px;height:auto;border-radius:3px;border:1px solid var(--edge);margin:0 auto 8px;display:block}
+.hcard .hn{font-family:var(--disp);font-weight:500;font-size:15.5px;line-height:1.2}
+.hcard .hv{font-family:var(--mono);font-size:12.5px;color:var(--text2);margin-top:7px;min-height:15px}
+.hcard.correct{border-color:var(--teal);background:rgba(54,192,164,.16);color:#bff3e6}
+.hcard.incorrect{border-color:var(--red);background:rgba(229,102,78,.16);color:#f6c5ba}
+.hcard:disabled{cursor:default}
+@media (max-width:760px){
+  #hilo{left:0;right:0;bottom:0;width:auto;transform:none;border-radius:16px 16px 0 0;border-bottom:0;
+    padding-bottom:max(16px,env(safe-area-inset-bottom))}
+}

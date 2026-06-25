@@ -7,6 +7,7 @@ import { $, globe } from './util.js';
 import { fitScope, fitCountry, frameWorld, zoomAt, clearMarks, mark, setFog, isFog } from './map.js';
 import { openDossier, closeDossier } from './dossier.js';
 import { Quiz, updateMastery } from './quiz.js';
+import { HiLo } from './hilo.js';
 
 /* ---------- search ---------- */
 const search=$('#search');
@@ -31,13 +32,18 @@ $('#zin').onclick=()=>zoomAt(...cw(),0.7); $('#zout').onclick=()=>zoomAt(...cw()
 const fogBtn=$('#zfog');
 fogBtn.onclick=()=>{ const on=!isFog(); setFog(on); fogBtn.classList.toggle('on',on); };
 
+HiLo.loadBest();   // restore the best Higher/Lower streak from storage
+
 /* ---------- mode switch ---------- */
 export function setMode(m){
   document.querySelectorAll('#modeSeg button').forEach(b=>b.classList.toggle('on',b.dataset.mode===m));
-  if(m==='quiz'){ $('#qscope').classList.add('show'); search.style.display='none'; $('#quiz').classList.add('show');
-    closeDossier(); Quiz.start(); killHint(); }
-  else { $('#qscope').classList.remove('show'); search.style.display=''; $('#quiz').classList.remove('show');
-    Quiz.active=false; clearMarks(); frameWorld(); }
+  $('#quiz').classList.remove('show'); $('#hilo').classList.remove('show');
+  Quiz.active=false; HiLo.active=false;
+  $('#qscope').classList.toggle('show', m==='quiz');
+  if(m==='explore'){ search.style.display=''; clearMarks(); closeDossier(); frameWorld(); return; }
+  search.style.display='none'; closeDossier(); killHint();
+  if(m==='quiz'){ $('#quiz').classList.add('show'); Quiz.start(); }
+  else if(m==='hilo'){ $('#hilo').classList.add('show'); HiLo.start(); }
 }
 document.querySelectorAll('#modeSeg button').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
 $('#scopeSel').onchange=e=>{ Quiz.scope=e.target.value; fitScope(Quiz.scope); Quiz.next(); updateMastery(); };

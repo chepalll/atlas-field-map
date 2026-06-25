@@ -47,6 +47,7 @@
     <div class="seg" id="modeSeg">
       <button data-mode="explore" class="on">Explore</button>
       <button data-mode="quiz">Quiz</button>
+      <button data-mode="hilo">Hi-Lo</button>
     </div>
   </div>
 
@@ -71,6 +72,13 @@
     <p class="qprompt" id="qprompt"></p>
     <div id="qchoices"></div>
     <div id="qfeed"></div>
+  </div>
+
+  <div id="hilo" class="gpanel">
+    <div class="qtopline"><span class="qkind">Higher or Lower</span><span class="hscore" id="hScore">Streak 0 · Best 0</span></div>
+    <p class="qprompt" id="hPrompt"></p>
+    <div class="hpair" id="hPair"></div>
+    <div id="hFeed"></div>
   </div>
 </div>
 <!-- INLINE:DATA -->
