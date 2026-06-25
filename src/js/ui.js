@@ -8,6 +8,7 @@ import { fitScope, fitCountry, frameWorld, zoomAt, clearMarks, mark, setFog, isF
 import { openDossier, closeDossier } from './dossier.js';
 import { Quiz, updateMastery } from './quiz.js';
 import { HiLo } from './hilo.js';
+import { Clues } from './clues.js';
 
 /* ---------- search ---------- */
 const search=$('#search');
@@ -34,16 +35,23 @@ fogBtn.onclick=()=>{ const on=!isFog(); setFog(on); fogBtn.classList.toggle('on'
 
 HiLo.loadBest();   // restore the best Higher/Lower streak from storage
 
+/* ---------- Progressive clues input wiring ---------- */
+Clues.loadBest();
+$('#cGuess').addEventListener('keydown', e => { if (e.key === 'Enter') Clues.guess(); });
+$('#cReveal').onclick = () => Clues.reveal();
+$('#cSkip').onclick = () => Clues.giveUp();
+
 /* ---------- mode switch ---------- */
 export function setMode(m){
   document.querySelectorAll('#modeSeg button').forEach(b=>b.classList.toggle('on',b.dataset.mode===m));
-  $('#quiz').classList.remove('show'); $('#hilo').classList.remove('show');
-  Quiz.active=false; HiLo.active=false;
+  $('#quiz').classList.remove('show'); $('#hilo').classList.remove('show'); $('#clues').classList.remove('show');
+  Quiz.active=false; HiLo.active=false; Clues.active=false;
   $('#qscope').classList.toggle('show', m==='quiz');
   if(m==='explore'){ search.style.display=''; clearMarks(); closeDossier(); frameWorld(); return; }
   search.style.display='none'; closeDossier(); killHint();
   if(m==='quiz'){ $('#quiz').classList.add('show'); Quiz.start(); }
   else if(m==='hilo'){ $('#hilo').classList.add('show'); HiLo.start(); }
+  else if(m==='clues'){ $('#clues').classList.add('show'); Clues.start(); }
 }
 document.querySelectorAll('#modeSeg button').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
 $('#scopeSel').onchange=e=>{ Quiz.scope=e.target.value; fitScope(Quiz.scope); Quiz.next(); updateMastery(); };

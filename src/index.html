@@ -48,6 +48,7 @@
       <button data-mode="explore" class="on">Explore</button>
       <button data-mode="quiz">Quiz</button>
       <button data-mode="hilo">Hi-Lo</button>
+      <button data-mode="clues">Clues</button>
     </div>
   </div>
 
@@ -79,6 +80,14 @@
     <p class="qprompt" id="hPrompt"></p>
     <div class="hpair" id="hPair"></div>
     <div id="hFeed"></div>
+  </div>
+
+  <div id="clues" class="gpanel">
+    <div class="qtopline"><span class="qkind">Guess the country</span><span class="hscore" id="cScore">Score 0 · Best 0</span></div>
+    <div id="cClues"></div>
+    <input id="cGuess" class="cguess" placeholder="Type the country…" autocomplete="off" spellcheck="false">
+    <div class="fbtns"><button id="cReveal">Reveal a clue</button><button id="cSkip">Give up</button></div>
+    <div id="cFeed"></div>
   </div>
 </div>
 <!-- INLINE:DATA -->

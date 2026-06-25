@@ -62,7 +62,15 @@
 .hcard.correct{border-color:var(--teal);background:rgba(54,192,164,.16);color:#bff3e6}
 .hcard.incorrect{border-color:var(--red);background:rgba(229,102,78,.16);color:#f6c5ba}
 .hcard:disabled{cursor:default}
+/* ---------- Progressive clues ---------- */
+#cClues{display:flex;flex-direction:column;gap:7px;margin-bottom:12px}
+.clue{font-size:13.5px;color:var(--text);background:rgba(255,255,255,.04);border:1px solid var(--edge);border-radius:9px;padding:9px 12px}
+.clab{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--text3);margin-right:8px}
+.cguess{width:100%;appearance:none;background:rgba(255,255,255,.05);border:1px solid var(--edge2);color:var(--text);
+  border-radius:9px;padding:11px 13px;font-family:var(--body);font-size:14px;margin-bottom:10px}
+.cguess::placeholder{color:var(--text3)}
+.cguess:focus{outline:none;border-color:var(--amber)}
 @media (max-width:760px){
-  #hilo{left:0;right:0;bottom:0;width:auto;transform:none;border-radius:16px 16px 0 0;border-bottom:0;
+  #hilo,#clues{left:0;right:0;bottom:0;width:auto;transform:none;border-radius:16px 16px 0 0;border-bottom:0;
     padding-bottom:max(16px,env(safe-area-inset-bottom))}
 }
