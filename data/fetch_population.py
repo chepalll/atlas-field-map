@@ -33,6 +33,7 @@ ALIASES = {
     "dr congo": "the democratic republic of congo",
     "czechia": "czech republic",
     "cape verde": "cabo verde",
+    "fiji": "fiji islands",
 }
 for iso3, d in base.items():
     nm = norm(d.get("name", ""))
@@ -40,8 +41,20 @@ for iso3, d in base.items():
     if isinstance(p, int) and p > 0:
         out[iso3] = {"value": p, "src": "samayo/country-json", "retrieved": today}
 
-# 2. CIA World Factbook — for entries the population dataset omits (Taiwan). ISO3 -> (region, GEC).
-CIA = {"TWN": ("east-n-southeast-asia", "tw")}
+# 2. CIA World Factbook — for entries the population dataset omits (Taiwan + disputed
+#    territories). ISO3 -> (region folder, FIPS/GEC file code). A wrong/absent code just
+#    404s and is skipped (no fabrication — values come from the actual Factbook file).
+CIA = {
+    "TWN":   ("east-n-southeast-asia", "tw"),         # Taiwan
+    "CS-KM": ("europe", "kv"), "UNK": ("europe", "kv"),  # Kosovo (non-standard ids in the geo data)
+    "JEY":   ("europe", "je"),                         # Jersey
+    "GGY":   ("europe", "gk"),                         # Guernsey
+    "IMN":   ("europe", "im"),                         # Isle of Man
+    "MAF":   ("central-america-n-caribbean", "rn"),    # Saint Martin
+    "BLM":   ("central-america-n-caribbean", "tb"),    # Saint Barthelemy
+    "SXM":   ("central-america-n-caribbean", "nn"),    # Sint Maarten
+    "CUW":   ("central-america-n-caribbean", "uc"),    # Curacao
+}
 for iso3, (region, gec) in CIA.items():
     try:
         fb = get(f"https://raw.githubusercontent.com/factbook/factbook.json/master/{region}/{gec}.json")
@@ -49,8 +62,9 @@ for iso3, (region, gec) in CIA.items():
         p = int(re.sub(r"[^\d]", "", txt.split("(")[0]))
         if p > 0:
             out[iso3] = {"value": p, "src": "CIA World Factbook", "retrieved": today}
+            print(f"  factbook {iso3}: {p:,}")
     except Exception as e:
-        print(f"  factbook {iso3} failed: {e}")
+        print(f"  factbook {iso3} skipped ({type(e).__name__})")
 
 (OVERLAY / "population.json").write_text(json.dumps(out, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 print(f"population.json: {len(out)} countries (samayo + CIA)")

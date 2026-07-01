@@ -2,7 +2,7 @@
 // The single-file build (Scriptable / file://) never registers a SW, so this is inert there.
 // CACHE is stamped with a content hash of the built HTML at build time, so every shipped
 // change yields a new cache name -> the updated SW re-caches and `activate` prunes the old.
-const CACHE = 'atlas-63929127';
+const CACHE = 'atlas-453e82fd';
 const SHELL = [
   './', './index.html', './atlas.html', './manifest.webmanifest',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png'

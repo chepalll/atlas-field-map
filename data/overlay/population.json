@@ -119,6 +119,11 @@
   "src": "samayo/country-json",
   "value": 3323929
  },
+ "BLM": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 7079
+ },
  "BLR": {
   "retrieved": "2026-07-01",
   "src": "samayo/country-json",
@@ -239,10 +244,20 @@
   "src": "samayo/country-json",
   "value": 4999441
  },
+ "CS-KM": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 1977093
+ },
  "CUB": {
   "retrieved": "2026-07-01",
   "src": "samayo/country-json",
   "value": 11338138
+ },
+ "CUW": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 153289
  },
  "CXR": {
   "retrieved": "2026-07-01",
@@ -334,6 +349,11 @@
   "src": "samayo/country-json",
   "value": 5515525
  },
+ "FJI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 883483
+ },
  "FLK": {
   "retrieved": "2026-07-01",
   "src": "samayo/country-json",
@@ -363,6 +383,11 @@
   "retrieved": "2026-07-01",
   "src": "samayo/country-json",
   "value": 3726549
+ },
+ "GGY": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 67923
  },
  "GHA": {
   "retrieved": "2026-07-01",
@@ -464,6 +489,11 @@
   "src": "samayo/country-json",
   "value": 267663435
  },
+ "IMN": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 92666
+ },
  "IND": {
   "retrieved": "2026-07-01",
   "src": "samayo/country-json",
@@ -503,6 +533,11 @@
   "retrieved": "2026-07-01",
   "src": "samayo/country-json",
   "value": 2934855
+ },
+ "JEY": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 103944
  },
  "JOR": {
   "retrieved": "2026-07-01",
@@ -608,6 +643,11 @@
   "retrieved": "2026-07-01",
   "src": "samayo/country-json",
   "value": 1927174
+ },
+ "MAF": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 33093
  },
  "MAR": {
   "retrieved": "2026-07-01",
@@ -969,6 +1009,11 @@
   "src": "samayo/country-json",
   "value": 1136191
  },
+ "SXM": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 46738
+ },
  "SYC": {
   "retrieved": "2026-07-01",
   "src": "samayo/country-json",
@@ -1063,6 +1108,11 @@
   "retrieved": "2026-07-01",
   "src": "samayo/country-json",
   "value": 300
+ },
+ "UNK": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 1977093
  },
  "URY": {
   "retrieved": "2026-07-01",
