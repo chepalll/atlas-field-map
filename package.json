@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Atlas — Field Map: offline, mobile-first geography learning app (single self-contained atlas.html, zero runtime deps).",
   "scripts": {
-    "build:data": "python data/build_data.py",
+    "build:data": "python data/build_data.py && python data/validate_data.py",
     "build": "node build.mjs",
     "dev": "node dev.mjs"
   },

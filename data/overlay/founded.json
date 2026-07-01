@@ -1,0 +1,977 @@
+{
+ "AFG": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 2021
+ },
+ "AGO": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1992
+ },
+ "ALB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1912
+ },
+ "AND": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1993
+ },
+ "ARE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1971
+ },
+ "ARG": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1816
+ },
+ "ARM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "ATG": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1981
+ },
+ "AUS": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1901
+ },
+ "AUT": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1918
+ },
+ "AZE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "BDI": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1962
+ },
+ "BEL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1830
+ },
+ "BEN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "BFA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "BGD": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1971
+ },
+ "BGR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1878
+ },
+ "BHR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1971
+ },
+ "BHS": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1973
+ },
+ "BIH": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1992
+ },
+ "BLR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "BLZ": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1981
+ },
+ "BOL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1825
+ },
+ "BRA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1822
+ },
+ "BRB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1966
+ },
+ "BRN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1984
+ },
+ "BTN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1949
+ },
+ "BWA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1966
+ },
+ "CAF": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "CAN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1867
+ },
+ "CHE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1848
+ },
+ "CHL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1810
+ },
+ "CHN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1949
+ },
+ "CIV": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "CMR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "COD": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "COG": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "COL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1810
+ },
+ "COM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1975
+ },
+ "CPV": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1975
+ },
+ "CRI": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1821
+ },
+ "CUB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1898
+ },
+ "CYP": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "CZE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1993
+ },
+ "DEU": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1949
+ },
+ "DJI": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1977
+ },
+ "DMA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1978
+ },
+ "DOM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1844
+ },
+ "DZA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1962
+ },
+ "ECU": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1840
+ },
+ "EGY": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1922
+ },
+ "ERI": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1993
+ },
+ "ESP": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1978
+ },
+ "EST": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1918
+ },
+ "ETH": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1995
+ },
+ "FIN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1917
+ },
+ "FJI": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1970
+ },
+ "FRA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1804
+ },
+ "FSM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1986
+ },
+ "GAB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "GBR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1801
+ },
+ "GEO": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "GHA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1957
+ },
+ "GIN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1958
+ },
+ "GMB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1965
+ },
+ "GNB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1974
+ },
+ "GNQ": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1968
+ },
+ "GRC": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1821
+ },
+ "GRD": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1974
+ },
+ "GTM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1821
+ },
+ "GUY": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1966
+ },
+ "HND": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1821
+ },
+ "HRV": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "HTI": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1804
+ },
+ "HUN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1000
+ },
+ "IDN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1945
+ },
+ "IND": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1947
+ },
+ "IRL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1937
+ },
+ "IRN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1979
+ },
+ "IRQ": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1932
+ },
+ "ISL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1944
+ },
+ "ISR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1948
+ },
+ "ITA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1946
+ },
+ "JAM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1962
+ },
+ "JOR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1946
+ },
+ "JPN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1947
+ },
+ "KAZ": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "KEN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1963
+ },
+ "KGZ": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "KHM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1953
+ },
+ "KIR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1979
+ },
+ "KNA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1967
+ },
+ "KOR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1948
+ },
+ "KWT": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "LAO": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1949
+ },
+ "LBN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1943
+ },
+ "LBR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1822
+ },
+ "LBY": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1977
+ },
+ "LCA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1979
+ },
+ "LIE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1806
+ },
+ "LKA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1972
+ },
+ "LSO": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1966
+ },
+ "LTU": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1990
+ },
+ "LUX": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1815
+ },
+ "LVA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1918
+ },
+ "MAR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 789
+ },
+ "MCO": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1297
+ },
+ "MDA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "MDG": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "MDV": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1968
+ },
+ "MEX": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1810
+ },
+ "MHL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1986
+ },
+ "MKD": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "MLI": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "MLT": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1964
+ },
+ "MMR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1948
+ },
+ "MNE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 2006
+ },
+ "MNG": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1992
+ },
+ "MOZ": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1975
+ },
+ "MRT": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "MUS": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1968
+ },
+ "MWI": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1964
+ },
+ "MYS": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1963
+ },
+ "NAM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1990
+ },
+ "NER": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "NGA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1963
+ },
+ "NIC": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1821
+ },
+ "NLD": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1815
+ },
+ "NOR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1905
+ },
+ "NPL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 2008
+ },
+ "NRU": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1968
+ },
+ "NZL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1986
+ },
+ "OMN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1970
+ },
+ "PAK": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1947
+ },
+ "PAN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1903
+ },
+ "PER": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1821
+ },
+ "PHL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1946
+ },
+ "PLW": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1994
+ },
+ "PNG": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1975
+ },
+ "POL": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1918
+ },
+ "PRK": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1948
+ },
+ "PRT": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1179
+ },
+ "PRY": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1811
+ },
+ "PSE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1988
+ },
+ "QAT": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1870
+ },
+ "ROU": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1859
+ },
+ "RUS": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1263
+ },
+ "RWA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1962
+ },
+ "SAU": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1727
+ },
+ "SDN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1956
+ },
+ "SEN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "SGP": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1965
+ },
+ "SLB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1978
+ },
+ "SLE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1971
+ },
+ "SLV": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1841
+ },
+ "SOM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "SRB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 2006
+ },
+ "SSD": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 2011
+ },
+ "STP": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1975
+ },
+ "SUR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1975
+ },
+ "SVK": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1993
+ },
+ "SVN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "SWE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 900
+ },
+ "SWZ": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1968
+ },
+ "SYC": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1976
+ },
+ "SYR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1920
+ },
+ "TCD": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "TGO": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1960
+ },
+ "THA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1768
+ },
+ "TJK": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "TKM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "TLS": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1975
+ },
+ "TON": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1970
+ },
+ "TTO": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1976
+ },
+ "TUN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1956
+ },
+ "TUR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1923
+ },
+ "TUV": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1978
+ },
+ "TWN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1912
+ },
+ "TZA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1964
+ },
+ "UGA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1962
+ },
+ "UKR": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "URY": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1825
+ },
+ "USA": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1784
+ },
+ "UZB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1991
+ },
+ "VAT": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1929
+ },
+ "VCT": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1979
+ },
+ "VEN": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1845
+ },
+ "VNM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1976
+ },
+ "VUT": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1980
+ },
+ "WSM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1962
+ },
+ "XKS": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 2008
+ },
+ "YEM": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1990
+ },
+ "ZAF": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1910
+ },
+ "ZMB": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1964
+ },
+ "ZWE": {
+  "retrieved": "2026-07-01",
+  "src": "wikidata:P571",
+  "value": 1980
+ }
+}
