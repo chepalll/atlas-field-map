@@ -41,7 +41,10 @@ export const Quiz={
     if(d.capital) q.push('capital');
     if(d.currency) q.push('currency');
     if(d.cca2 && FLAGS[d.cca2.toLowerCase()]) q.push('flag');
-    this.queue=q;
+    if(d.region) q.push('region');
+    if(d.founded) q.push('founded');
+    if((d.borders||[]).some(c=>DATA[c]&&DATA[c].name)) q.push('neighbour');
+    this.queue=shuffle(q).slice(0,4);   // mix the fact types and cap the block length
     this.type='locate'; this.target=this.focus; this.tick++;
     this.render();
   },
@@ -55,7 +58,7 @@ export const Quiz={
   },
   render(){
     const id=this.target, d=DATA[id];
-    const kinds={capital:'Name the capital',currency:'Name the currency',flag:'Match the flag',locate:'Locate on the map'};
+    const kinds={capital:'Name the capital',currency:'Name the currency',flag:'Match the flag',locate:'Locate on the map',region:'Pick the region',founded:'Founding year',neighbour:'Name a neighbour'};
     $('#qkind').textContent=kinds[this.type];
     const choices=$('#qchoices'); choices.className=''; choices.innerHTML='';
     if(this.type==='locate'){
@@ -75,6 +78,17 @@ export const Quiz={
     } else if(this.type==='flag'){
       $('#qprompt').innerHTML=`Which flag belongs to <b>${d.name}</b>?`;
       this.renderFlagOpts(d.cca2, this.distract(id,'cca2'));
+    } else if(this.type==='region'){
+      $('#qprompt').innerHTML=`${flagImg(d.cca2,'flag-xs')}Which region is <b>${d.name}</b> in?`;
+      this.renderOpts(d.region, this.regionDistract(id));
+    } else if(this.type==='founded'){
+      $('#qprompt').innerHTML=`${flagImg(d.cca2,'flag-xs')}When was <b>${d.name}</b> established?`;
+      this.renderOpts(String(d.founded), this.foundedDistract(id));
+    } else if(this.type==='neighbour'){
+      const nb=(d.borders||[]).map(c=>DATA[c]&&DATA[c].name).filter(Boolean);
+      const correct=nb[(Math.random()*nb.length)|0];
+      $('#qprompt').innerHTML=`${flagImg(d.cca2,'flag-xs')}Which country borders <b>${d.name}</b>?`;
+      this.renderOpts(correct, this.neighbourDistract(id, nb));
     }
   },
   distract(id,field){
@@ -83,6 +97,24 @@ export const Quiz={
     let same=shuffle(pool.filter(x=>DATA[x].region===reg)), other=shuffle(pool.filter(x=>DATA[x].region!==reg));
     const out=[],used=new Set([get(id)]);
     for(const x of same.concat(other)){ const v=get(x); if(used.has(v))continue; used.add(v); out.push(v); if(out.length>=3)break; }
+    return out;
+  },
+  regionDistract(id){
+    const all=['Africa','Americas','Asia','Europe','Oceania','Antarctic'];
+    return shuffle(all.filter(r=>r!==DATA[id].region)).slice(0,3);
+  },
+  foundedDistract(id){                       // real founding years of other countries (§6.5)
+    const used=new Set([String(DATA[id].founded)]), out=[];
+    for(const v of shuffle([...WORLDIDS].filter(x=>x!==id&&DATA[x]&&DATA[x].founded).map(x=>DATA[x].founded))){
+      const s=String(v); if(used.has(s))continue; used.add(s); out.push(s); if(out.length>=3)break;
+    }
+    return out;
+  },
+  neighbourDistract(id, nb){                 // countries that do NOT border the target
+    const border=new Set(DATA[id].borders||[]), used=new Set(nb), out=[];
+    for(const x of shuffle([...WORLDIDS].filter(x=>x!==id&&DATA[x]&&DATA[x].name&&!border.has(x)))){
+      const v=DATA[x].name; if(used.has(v))continue; used.add(v); out.push(v); if(out.length>=3)break;
+    }
     return out;
   },
   renderOpts(correct, distract){
@@ -149,7 +181,7 @@ export const Quiz={
     else if(ok) intro='Correct';
     else if(this.type==='locate' && wrongId && DATA[wrongId]) intro=`That was ${DATA[wrongId].name} — this is ${d.name}`;
     else if(ansText) intro=`Not quite — the ${ansLabel} is ${ansText}`;
-    else intro=`Not quite — it’s ${d.name}`;
+    else intro='Not quite';   // the correct multiple-choice option is highlighted in green
     const tone = revealed ? 'reveal' : (ok?'ok':'no');
     const icon = revealed ? '⌖' : (ok?'✓':'✕');
     // full facts only once this country's question block is complete — no spoilers for upcoming questions
