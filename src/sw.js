@@ -4,7 +4,8 @@
 // change yields a new cache name -> the updated SW re-caches and `activate` prunes the old.
 const CACHE = '__ATLAS_CACHE__';
 const SHELL = [
-  './', './index.html', './atlas.html', './manifest.webmanifest', './icons/icon.svg'
+  './', './index.html', './atlas.html', './manifest.webmanifest',
+  './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png'
 ];
 
 self.addEventListener('install', (e) => {
