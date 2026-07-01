@@ -1,0 +1,1132 @@
+{
+ "ABW": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 105845
+ },
+ "AFG": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 37172386
+ },
+ "AGO": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 30809762
+ },
+ "AIA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 15094
+ },
+ "ALB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2866376
+ },
+ "AND": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 77006
+ },
+ "ARE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 9630959
+ },
+ "ARG": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 44494502
+ },
+ "ARM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2951776
+ },
+ "ASM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 55465
+ },
+ "ATA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1106
+ },
+ "ATG": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 96286
+ },
+ "AUS": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 24982688
+ },
+ "AUT": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 8840521
+ },
+ "AZE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 9939800
+ },
+ "BDI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 11175378
+ },
+ "BEL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 11433256
+ },
+ "BEN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 11485048
+ },
+ "BFA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 19751535
+ },
+ "BGD": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 161356039
+ },
+ "BGR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 7025037
+ },
+ "BHR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1569439
+ },
+ "BHS": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 385640
+ },
+ "BIH": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 3323929
+ },
+ "BLR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 9483499
+ },
+ "BLZ": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 383071
+ },
+ "BMU": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 63973
+ },
+ "BOL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 11353142
+ },
+ "BRA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 209469333
+ },
+ "BRB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 286641
+ },
+ "BRN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 428962
+ },
+ "BTN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 754394
+ },
+ "BWA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2254126
+ },
+ "CAF": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4666377
+ },
+ "CAN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 37057765
+ },
+ "CCK": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 596
+ },
+ "CHE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 8513227
+ },
+ "CHL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 18729160
+ },
+ "CHN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1392730000
+ },
+ "CIV": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 25069229
+ },
+ "CMR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 25216237
+ },
+ "COD": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 84068091
+ },
+ "COG": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 5244363
+ },
+ "COK": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 17379
+ },
+ "COL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 49648685
+ },
+ "COM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 832322
+ },
+ "CPV": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 555987
+ },
+ "CRI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4999441
+ },
+ "CUB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 11338138
+ },
+ "CXR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1402
+ },
+ "CYM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 64174
+ },
+ "CYP": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1189265
+ },
+ "CZE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 10629928
+ },
+ "DEU": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 82905782
+ },
+ "DJI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 958920
+ },
+ "DMA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 71625
+ },
+ "DNK": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 5793636
+ },
+ "DOM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 10627165
+ },
+ "DZA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 42228429
+ },
+ "ECU": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 17084357
+ },
+ "EGY": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 98423595
+ },
+ "ERI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 6213972
+ },
+ "ESH": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 652271
+ },
+ "ESP": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 46796540
+ },
+ "EST": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1321977
+ },
+ "ETH": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 109224559
+ },
+ "FIN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 5515525
+ },
+ "FLK": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2840
+ },
+ "FRA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 66977107
+ },
+ "FRO": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 48497
+ },
+ "GAB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2119275
+ },
+ "GBR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 66460344
+ },
+ "GEO": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 3726549
+ },
+ "GHA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 29767108
+ },
+ "GIB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 33718
+ },
+ "GIN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 12414318
+ },
+ "GLP": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 395700
+ },
+ "GMB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2280102
+ },
+ "GNB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1874309
+ },
+ "GNQ": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1308974
+ },
+ "GRC": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 10731726
+ },
+ "GRD": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 111454
+ },
+ "GRL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 56025
+ },
+ "GTM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 17247807
+ },
+ "GUF": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 290691
+ },
+ "GUM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 165768
+ },
+ "GUY": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 779004
+ },
+ "HKG": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 7451000
+ },
+ "HND": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 9587522
+ },
+ "HRV": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4087843
+ },
+ "HTI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 11123176
+ },
+ "HUN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 9775564
+ },
+ "IDN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 267663435
+ },
+ "IND": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1352617328
+ },
+ "IRL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4867309
+ },
+ "IRN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 81800269
+ },
+ "IRQ": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 38433600
+ },
+ "ISL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 352721
+ },
+ "ISR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 8882800
+ },
+ "ITA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 60421760
+ },
+ "JAM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2934855
+ },
+ "JOR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 9956011
+ },
+ "JPN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 126529100
+ },
+ "KAZ": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 18272430
+ },
+ "KEN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 51393010
+ },
+ "KGZ": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 6322800
+ },
+ "KHM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 16249798
+ },
+ "KIR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 115847
+ },
+ "KNA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 52441
+ },
+ "KOR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 51606633
+ },
+ "KWT": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4137309
+ },
+ "LAO": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 7061507
+ },
+ "LBN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 6848925
+ },
+ "LBR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4818977
+ },
+ "LBY": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 6678567
+ },
+ "LCA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 181889
+ },
+ "LIE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 37910
+ },
+ "LKA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 21670000
+ },
+ "LSO": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2108132
+ },
+ "LTU": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2801543
+ },
+ "LUX": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 607950
+ },
+ "LVA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1927174
+ },
+ "MAR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 36029138
+ },
+ "MCO": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 38682
+ },
+ "MDA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2706049
+ },
+ "MDG": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 26262368
+ },
+ "MDV": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 515696
+ },
+ "MEX": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 126190788
+ },
+ "MHL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 58413
+ },
+ "MKD": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2084367
+ },
+ "MLI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 19077690
+ },
+ "MLT": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 484630
+ },
+ "MMR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 53708395
+ },
+ "MNE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 631219
+ },
+ "MNG": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 3170208
+ },
+ "MNP": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 56882
+ },
+ "MOZ": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 29495962
+ },
+ "MRT": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4403319
+ },
+ "MSR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 5900
+ },
+ "MTQ": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 376480
+ },
+ "MUS": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1265303
+ },
+ "MWI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 18143315
+ },
+ "MYS": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 31528585
+ },
+ "MYT": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 270372
+ },
+ "NAM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2448255
+ },
+ "NCL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 284060
+ },
+ "NER": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 22442948
+ },
+ "NFK": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2169
+ },
+ "NGA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 195874740
+ },
+ "NIC": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 6465513
+ },
+ "NIU": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1624
+ },
+ "NLD": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 17231624
+ },
+ "NOR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 5311916
+ },
+ "NPL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 28087871
+ },
+ "NRU": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 12704
+ },
+ "NZL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4841000
+ },
+ "OMN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4829483
+ },
+ "PAK": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 212215030
+ },
+ "PAN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4176873
+ },
+ "PER": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 31989256
+ },
+ "PHL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 106651922
+ },
+ "PLW": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 17907
+ },
+ "PNG": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 8606316
+ },
+ "POL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 37974750
+ },
+ "PRI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 3195153
+ },
+ "PRK": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 25549819
+ },
+ "PRT": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 10283822
+ },
+ "PRY": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 6956071
+ },
+ "PSE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 4569087
+ },
+ "PYF": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 277679
+ },
+ "QAT": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2781677
+ },
+ "REU": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 859959
+ },
+ "ROU": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 19466145
+ },
+ "RUS": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 144478050
+ },
+ "RWA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 12301939
+ },
+ "SAU": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 33699947
+ },
+ "SDN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 41801533
+ },
+ "SEN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 15854360
+ },
+ "SGP": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 5638676
+ },
+ "SJM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2572
+ },
+ "SLB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 652858
+ },
+ "SLE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 7650154
+ },
+ "SLV": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 6420744
+ },
+ "SMR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 33785
+ },
+ "SOM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 15008154
+ },
+ "SPM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 5888
+ },
+ "SRB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 6963764
+ },
+ "SSD": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 10975920
+ },
+ "STP": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 211028
+ },
+ "SUR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 575991
+ },
+ "SVK": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 5446771
+ },
+ "SVN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 2073894
+ },
+ "SWE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 10175214
+ },
+ "SWZ": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1136191
+ },
+ "SYC": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 96762
+ },
+ "SYR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 16906283
+ },
+ "TCA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 37665
+ },
+ "TCD": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 15477751
+ },
+ "TGO": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 7889094
+ },
+ "THA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 69428524
+ },
+ "TJK": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 9100837
+ },
+ "TKL": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1411
+ },
+ "TKM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 5850908
+ },
+ "TON": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 103197
+ },
+ "TTO": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 1389858
+ },
+ "TUN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 11565204
+ },
+ "TUR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 82319724
+ },
+ "TUV": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 11508
+ },
+ "TWN": {
+  "retrieved": "2026-07-01",
+  "src": "CIA World Factbook",
+  "value": 23600776
+ },
+ "TZA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 56318348
+ },
+ "UGA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 42723139
+ },
+ "UKR": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 44622516
+ },
+ "UMI": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 300
+ },
+ "URY": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 3449299
+ },
+ "USA": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 326687501
+ },
+ "UZB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 32955400
+ },
+ "VCT": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 110210
+ },
+ "VEN": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 28870195
+ },
+ "VNM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 95540395
+ },
+ "VUT": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 292680
+ },
+ "WLF": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 15289
+ },
+ "WSM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 196130
+ },
+ "YEM": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 28498687
+ },
+ "ZAF": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 57779622
+ },
+ "ZMB": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 17351822
+ },
+ "ZWE": {
+  "retrieved": "2026-07-01",
+  "src": "samayo/country-json",
+  "value": 14439018
+ }
+}

@@ -26,7 +26,21 @@ for iso3, d in base.items():
             d["founded"] = ov["value"]
             added += 1
 
+# Population gap-fill: the base matched population by NAME, dropping renamed / variant /
+# disputed entries (Türkiye, DR Congo, Taiwan, ...). Fill only genuine gaps from the ISO3-
+# keyed overlay (samayo + CIA); a base value always wins.
+ppath = ROOT / "overlay" / "population.json"
+pop = json.loads(ppath.read_text(encoding="utf-8")) if ppath.exists() else {}
+padded = 0
+for iso3, d in base.items():
+    if d.get("population") is None:
+        ov = pop.get(iso3)
+        if ov and isinstance(ov.get("value"), int):
+            d["population"] = ov["value"]
+            padded += 1
+
 out = json.dumps(base, ensure_ascii=False, separators=(",", ":"))
 (ROOT / "dist" / "countries.json").write_text(out, encoding="utf-8")
-with_founded = sum(1 for d in base.values() if d.get("founded") is not None)
-print(f"countries.json: {len(base)} countries, {with_founded} with 'founded' (+{added} from overlay >= {MIN_FOUNDED}; curated preserved)")
+wf = sum(1 for d in base.values() if d.get("founded") is not None)
+wp = sum(1 for d in base.values() if d.get("population") is not None)
+print(f"countries.json: {len(base)} countries | founded {wf} (+{added} overlay) | population {wp} (+{padded} overlay)")
